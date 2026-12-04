@@ -84,6 +84,14 @@ Each row represents a connection between two nodes.
 
 The application validates uploaded data and constructs a network for analysis.
 
+### Sample Dataset
+
+Want to try NetScope without creating your own dataset?
+
+[**Download the sample network CSV**](sample_network.csv)
+
+Upload this file through the Dataset Configuration panel to explore a sample social network containing 9 nodes and 12 connections.
+
 ## Analytical Methods
 
 NetScope incorporates several network analysis techniques, including:
